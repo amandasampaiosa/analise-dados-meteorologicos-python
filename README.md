@@ -60,7 +60,7 @@ pip install matplotlib
 3. Execute o programa:
 
 ```bash
-python Dados-Logica-de-Programacao.py
+python projeto_2-LP.py
 ```
 
 ## Objetivo Acadêmico
