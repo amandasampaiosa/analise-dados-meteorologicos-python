@@ -62,6 +62,14 @@ pip install matplotlib
 ```bash
 python projeto_2-LP.py
 ```
+## Base de Dados
+
+O projeto utiliza como exemplo o arquivo `Anexo_Arquivo_Dados_Projeto_Logica_e_programacao_de_computadores.csv`, disponibilizado para fins acadêmicos. No entanto, o sistema pode ser adaptado para analisar outros conjuntos de dados meteorológicos em formato CSV, desde que mantenham a mesma estrutura de colunas utilizada neste projeto (data, precipitação, temperatura máxima, temperatura mínima, umidade relativa do ar e velocidade do vento).
+
+Isso permite reutilizar o código para análises de diferentes localidades e períodos históricos.
+1. Certifique-se de que o arquivo CSV utilizado esteja na mesma pasta do programa.
+2. Caso utilize uma base de dados diferente, mantenha a mesma estrutura de colunas esperada pelo sistema.
+
 
 ## Objetivo Acadêmico
 
